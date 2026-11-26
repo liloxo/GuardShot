@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GuardShot</string>
+    <string name="device_admin_label">GuardShot Anti-Theft</string>
+    <string name="device_admin_description">Allows GuardShot to detect failed unlock attempts and capture an intruder selfie for your own device protection.</string>
+    <string name="capture_channel_name">Intruder capture</string>
+    <string name="capture_channel_desc">Shown briefly while GuardShot captures evidence after a failed unlock.</string>
+    <string name="capture_notification_title">Capturing evidence…</string>
+    <string name="intruder_notification_title">Failed unlock detected</string>
+    <string name="intruder_notification_body">A photo was saved. Open GuardShot to review.</string>
+    <string name="watch_channel_name">Protection active</string>
+    <string name="watch_channel_desc">Keeps GuardShot ready while your phone is locked.</string>
+    <string name="watch_notification_title">GuardShot is protecting</string>
+    <string name="watch_notification_body">Watching for failed unlock attempts</string>
+</resources>
